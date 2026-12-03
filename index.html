@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>AVSimulation — Innovate, Simulate, Accelerate</title>
+  <meta name="description" content="SCANeR studio et les simulateurs AVSimulation. Le logiciel, les packs, et les salles qui le font tourner.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@300;400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=produit2">
+  <link rel="icon" href="assets/logo.png">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="topbar">
+    <a class="brand" href="#film" aria-label="AVSimulation, accueil">
+      <img src="assets/logo.png" alt="AVSimulation">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+      <span class="sr-only">Ouvrir le menu</span>
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="menu" data-nav>
+      <a href="#film">SCANeR</a>
+      <a href="#simulateurs">Simulateurs</a>
+      <a href="#preuves">Références</a>
+      <a class="btn" href="#demo">Demander une démo</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="story" id="story" data-story>
+      <div class="mark" id="film" data-mark="0"></div>
+      <div class="mark" id="terrain" data-mark="0.42"></div>
+      <div class="mark" id="simulateurs" data-mark="0.72"></div>
+      <div class="story-pin">
+        <div class="shot" data-shot="road" data-seq="assets/seq30" data-count="239" style="opacity:1">
+          <canvas class="screen" data-canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="shot" data-shot="terrain" data-seq="assets/seq2-30" data-count="239">
+          <canvas class="screen" data-canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="veil" aria-hidden="true"></div>
+        <div class="chapters">
+          <article class="chapter is-on" data-chapter data-from="0">
+            <p class="over">Innovate, Simulate, Accelerate</p>
+            <h1>SCANeR studio.</h1>
+            <p>Le logiciel, du poste ingénieur jusqu'au simulateur. Modèles éditables pour les routes, la dynamique, le trafic, les capteurs et l'environnement.</p>
+            <ul class="sheet">
+              <li><strong>Foundation Pack</strong><span>Le seul pack autonome. Terrain, véhicules, trafic, dynamique. Rien d'autre à installer pour commencer.</span></li>
+              <li><strong>Le métier</strong><span>AD/ADAS, éclairage, facteurs humains, capteurs physiques, véhicules spéciaux.</span></li>
+              <li><strong>La façon de travailler</strong><span>Environnements 3D, simulation massive, NCAP, cibles temps réel.</span></li>
+            </ul>
+            <a class="btn btn-light" href="#demo">Réserver une démo</a>
+          </article>
+          <article class="chapter" data-chapter data-from="0.14" inert>
+            <p class="over">Le même modèle</p>
+            <h2>Poste, cloud, banc, salle.</h2>
+            <p>Ce qui est réglé dans SCANeR se rejoue sur le poste, dans le cloud, sur banc, puis avec un conducteur dans la boucle. Le scénario ne se réécrit pas.</p>
+          </article>
+          <article class="chapter" data-chapter data-from="0.34" inert>
+            <p class="over">SCANeR 2026.2</p>
+            <h2>Du relief réel au terrain roulable.</h2>
+            <ol class="steps">
+              <li>Importer le modèle de terrain, en TIFF.</li>
+              <li>Plaquer le réseau : altitude et dévers viennent du sol.</li>
+              <li>Nettoyer le profil vertical, bosses et cassures.</li>
+              <li>Corriger les lacets, en clothoïde ou en Bézier.</li>
+              <li>Générer le terrain 3D.</li>
+            </ol>
+          </article>
+          <article class="chapter" data-chapter data-from="0.52" inert>
+            <p class="over">Horizon électronique</p>
+            <h2>ADASIS v3, voie par voie.</h2>
+            <p>Dans SCANeR, l'horizon électronique tient le rôle du fournisseur. Il décrit la route devant, au niveau de la voie, et l'envoie au système sous test.</p>
+          </article>
+          <article class="chapter" data-chapter data-from="0.68" inert>
+            <p class="over">Compact</p>
+            <h2>SimEASY et SimFLEX.</h2>
+            <ul class="sheet">
+              <li><strong>SimEASY</strong><span>Clé en main, déplaçable par une personne. Études de conduite générales. La version + ajoute 3 degrés de liberté.</span></li>
+              <li><strong>SimFLEX</strong><span>Cockpit modulaire fabriqué en France, trois écrans 4K. La version 6+ passe à 6 degrés de liberté.</span></li>
+            </ul>
+          </article>
+          <article class="chapter" data-chapter data-from="0.78" inert>
+            <p class="over">Cabine</p>
+            <h2>SimREAL et SimDYN.</h2>
+            <ul class="sheet">
+              <li><strong>SimREAL</strong><span>Cockpit complet, mouvement à 3 degrés. AD/ADAS et études conducteur. Évolutif vers un SimDYN.</span></li>
+              <li><strong>SimDYN</strong><span>Véhicule complet sur 6 degrés, visuel 240°. Facteurs humains, interface, ADAS, confort.</span></li>
+            </ul>
+          </article>
+          <article class="chapter" data-chapter data-from="0.88" inert>
+            <p class="over">Avancé</p>
+            <h2>SimPULSE et SimELITE.</h2>
+            <ul class="sheet">
+              <li><strong>SimPULSE</strong><span>Pour les nouveaux modes de conduite et l'ADAS. Échange de cockpit. 5 m/s², 5 m/s, excursions de 5 m.</span></li>
+              <li><strong>SimELITE</strong><span>Dôme visuel 360°, excursions de plus de 20 m. Échange de cockpit, relié aux bancs et aux autres simulateurs.</span></li>
+            </ul>
+            <a class="btn btn-light" href="#demo">Décrire mon cas</a>
+          </article>
+        </div>
+        <p class="reel" data-reel>01</p>
+        <p class="hint" data-hint>Défiler</p>
+        <div class="bar" aria-hidden="true"><span data-bar></span></div>
+      </div>
+    </section>
+
+    <section class="proof" id="preuves">
+      <div class="wrap">
+        <p class="over">Références</p>
+        <div class="quotes">
+          <figure>
+            <blockquote lang="en">We have decided to commit globally to SCANeR platform for the future after an extensive review of 10 different software providers.</blockquote>
+            <figcaption>Mike Blommer, Ford</figcaption>
+          </figure>
+          <figure>
+            <blockquote lang="en">We chose to work with SCANeR on our projects because we wanted a tool that was flexible, open, easy and quick for our teams to learn.</blockquote>
+            <figcaption>Thierry Poulain, Université Polytechnique Hauts-de-France</figcaption>
+          </figure>
+        </div>
+        <ul class="cases">
+          <li><strong>Renault Group</strong><span>SCANeR studio, chef d'orchestre de la conception et de la validation.</span></li>
+          <li><strong>University of Technology Sydney</strong><span>Étude de la somnolence au volant, menée avec SCANeR.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="finale" id="demo">
+      <div class="wrap demo-grid">
+        <div>
+          <p class="kicker">Démarrer</p>
+          <h2>Parlez-nous du cas, pas du catalogue.</h2>
+          <ol>
+            <li><strong>Cadrer</strong><span>ADAS, dynamique, humain, éclairage, infrastructure ou véhicule spécial.</span></li>
+            <li><strong>Montrer</strong><span>Un scénario à vous. La 2026.2 si le relief ou l'horizon est le sujet.</span></li>
+            <li><strong>Déployer</strong><span>Formation, environnements 3D, support. Le simulateur s'il sert la mesure.</span></li>
+          </ol>
+        </div>
+        <form class="form" id="demo-form" novalidate>
+          <div class="form-row">
+            <label>Nom<input name="nom" type="text" autocomplete="name" required></label>
+            <label>Email professionnel<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>Organisation<input name="org" type="text" autocomplete="organization" required></label>
+          <label>Cas d'usage
+            <select name="usage" required>
+              <option value="">Choisir</option>
+              <option>AD / ADAS</option>
+              <option>Dynamique véhicule</option>
+              <option>Facteurs humains</option>
+              <option>Éclairage</option>
+              <option>Infrastructures</option>
+              <option>Véhicules spéciaux</option>
+              <option>Simulateur</option>
+            </select>
+          </label>
+          <label>Le cas à montrer<textarea name="message" rows="4" placeholder="Protocole, véhicule, échéance."></textarea></label>
+          <p class="form-error" data-form-error hidden></p>
+          <button class="btn btn-block" type="submit">Demander l'échange</button>
+          <p class="fine">Aperçu. Aucun message n'est envoyé.</p>
+          <div class="form-success" data-success hidden role="status">
+            <p class="kicker">Demande préparée</p>
+            <h3>L'échange part de votre cas.</h3>
+            <p data-success-copy></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <img src="assets/logo.png" alt="AVSimulation">
+      <p>Sogeclair · Renault · Dassault Systèmes · UTAC</p>
+      <p><a href="mailto:contact@avsimulation.com">contact@avsimulation.com</a><br>1 Cours de l'île Seguin, 92100 Boulogne-Billancourt</p>
+      <p class="fine">Proposition de page, novembre 2026. Pas le site en production. Charte, citations et faits repris des pages publiques d'AVSimulation.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=glide4"></script>
+</body>
+</html>
