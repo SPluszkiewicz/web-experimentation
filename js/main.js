@@ -1,8 +1,6 @@
 (function () {
   const headerToggle = document.querySelector("[data-nav-toggle]");
   const nav = document.querySelector("[data-nav]");
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
   const story = document.querySelector("[data-story]");
   const chapters = Array.from(story.querySelectorAll("[data-chapter]"));
   const bar = story.querySelector("[data-bar]");
@@ -178,16 +176,7 @@
     }
   }
 
-  if (reduce) {
-    chapters.forEach((chapter) => {
-      chapter.inert = false;
-    });
-    const road = shots.find((state) => state.name === "road");
-    if (road) {
-      road.node.style.opacity = "1";
-      paint(road, 0);
-    }
-  } else {
+  {
     let shown = readProgress();
     let last = performance.now();
     let running = false;

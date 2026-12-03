@@ -451,21 +451,3 @@ figcaption { margin-top: 14px; color: var(--muted); }
   .story { height: 440vh; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .story { height: auto; }
-  .story-pin { position: relative; height: auto; min-height: 100vh; }
-  .chapters { position: relative; }
-  .chapter {
-    position: relative;
-    left: auto;
-    right: auto;
-    top: auto;
-    bottom: auto;
-    transform: none;
-    opacity: 1;
-    pointer-events: auto;
-    margin: 64px auto;
-  }
-  .hint, .bar { display: none; }
-  .proof, .finale { margin-top: 0; -webkit-mask-image: none; mask-image: none; }
-}
